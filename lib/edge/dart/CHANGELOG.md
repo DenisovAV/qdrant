@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.0+1
+
+- API docs: the Rust doc comments of the engine API now reach the Dart
+  classes, methods and fields.
+- `repository` points to the fork that holds the SDK sources.
+
 ## 0.9.0
 
 The first stable release on the Qdrant Edge 0.9.0 engine: 0.9.0-dev.2 as is,
