@@ -1,5 +1,7 @@
 # Qdrant Edge — Dart & Flutter
 
+> **Community build of Qdrant Edge.**
+
 On-device vector search for Dart and Flutter, powered by
 [Qdrant Edge](https://qdrant.tech/documentation/edge/) — the Qdrant search
 engine running **in-process**, no server and no network.

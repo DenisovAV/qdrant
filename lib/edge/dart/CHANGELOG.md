@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.0+2
+
+- The package is marked as a community build of Qdrant Edge, and issues go to
+  the flutter_edge_ai tracker.
+
 ## 0.9.0+1
 
 - API docs: the Rust doc comments of the engine API now reach the Dart

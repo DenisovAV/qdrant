@@ -1,11 +1,11 @@
 name: qdrant_edge
 description: >-
-  On-device vector search for Dart and Flutter, powered by the qdrant-edge Rust
-  engine through UniFFI — the same shared FFI crate as the Swift and Kotlin SDKs.
-version: 0.9.0+1
+  Community build of Qdrant Edge: on-device vector search for Dart and Flutter,
+  powered by the qdrant-edge Rust engine through UniFFI.
+version: 0.9.0+2
 repository: https://github.com/DenisovAV/qdrant/tree/qdrant-edge-dart/lib/edge/dart
 homepage: https://qdrant.tech/documentation/edge/
-issue_tracker: https://github.com/qdrant/qdrant/issues
+issue_tracker: https://github.com/DenisovAV/flutter_edge_ai/issues
 topics:
   - vector-search
   - embeddings
