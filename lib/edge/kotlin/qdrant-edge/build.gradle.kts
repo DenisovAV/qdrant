@@ -3,7 +3,7 @@
 // .so libraries + idiomatic suspend helpers (Coroutines.kt). The generated
 // bindings ARE the public API — no typealias facade (it drifted, couldn't
 // re-export sealed-class variants, and leaked the raw package via `api(...)`).
-// Published as the single artifact `io.qdrant:qdrant-edge`.
+// Published as the single artifact `io.github.denisovav:qdrant-edge` (community build).
 //
 // The generated file also carries UniFFI's `public` plumbing (FfiConverter*,
 // RustBuffer, uniffi*). Unlike the Swift SDK (which demotes its equivalents to
@@ -114,10 +114,10 @@ afterEvaluate {
                 pom {
                     name.set("Qdrant Edge")
                     description.set(
-                        "Native Android SDK for Qdrant Edge — an in-process, " +
-                            "on-device vector search engine."
+                        "Community build of Qdrant Edge: on-device vector search " +
+                            "for Android, from the qdrant-edge Rust engine via UniFFI."
                     )
-                    url.set("https://qdrant.tech/edge/")
+                    url.set("https://github.com/DenisovAV/qdrant/tree/qdrant-edge-kotlin/lib/edge/kotlin")
                     licenses {
                         license {
                             name.set("Apache License 2.0")
@@ -126,15 +126,15 @@ afterEvaluate {
                     }
                     developers {
                         developer {
-                            id.set("qdrant")
-                            name.set("Qdrant Team")
-                            email.set("info@qdrant.tech")
+                            id.set("DenisovAV")
+                            name.set("Sasha Denisov")
+                            email.set("denisov.shureg@gmail.com")
                         }
                     }
                     scm {
-                        url.set("https://github.com/qdrant/qdrant")
-                        connection.set("scm:git:https://github.com/qdrant/qdrant.git")
-                        developerConnection.set("scm:git:ssh://git@github.com/qdrant/qdrant.git")
+                        url.set("https://github.com/DenisovAV/qdrant/tree/qdrant-edge-kotlin")
+                        connection.set("scm:git:https://github.com/DenisovAV/qdrant.git")
+                        developerConnection.set("scm:git:ssh://git@github.com/DenisovAV/qdrant.git")
                     }
                 }
             }

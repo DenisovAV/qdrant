@@ -1,5 +1,7 @@
 # Qdrant Edge — Kotlin (Android)
 
+> **Community build of Qdrant Edge.**
+
 Kotlin bindings for [Qdrant Edge](https://qdrant.tech/documentation/edge/edge-quickstart/),
 built from the shared `qdrant-edge-ffi` Rust crate via [UniFFI](https://github.com/mozilla/uniffi-rs).
 Android is the only packaged target today (the ABIs below); the module is named
@@ -55,16 +57,16 @@ neither until the build script produces them. Then:
 // settings.gradle.kts
 includeBuild("path/to/qdrant/lib/edge/kotlin") {
     dependencySubstitution {
-        substitute(module("io.qdrant:qdrant-edge")).using(project(":qdrant-edge"))
+        substitute(module("io.github.denisovav:qdrant-edge")).using(project(":qdrant-edge"))
     }
 }
 ```
 
-### From Maven Central (once published)
+### From Maven Central
 
 ```kotlin
 dependencies {
-    implementation("io.qdrant:qdrant-edge:<version>")
+    implementation("io.github.denisovav:qdrant-edge:0.9.0")
 }
 ```
 
@@ -80,7 +82,7 @@ dependencies {
 
 A single published Gradle module, `:qdrant-edge` — the generated bindings, the
 native libraries, and the hand-written suspend helpers all ship together as the
-one artifact `io.qdrant:qdrant-edge`.
+one artifact `io.github.denisovav:qdrant-edge`.
 
 ```text
 kotlin/
